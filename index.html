@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Theme Switcher</title>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html" aria-current="page">Hueshift</a>
+      <a target="_blank" href="https://github.com/sunderkumar098">💻 GitHub</a>
+    </nav>
+
+    <header class="hero">
+      <h1>HueShift</h1>
+      <p>Transform your webpage with beautiful color themes.</p>
+
+      <button id="random-btn">Explore Themes</button>
+      <button id="mode-btn">🌙 Dark Mode</button>
+      <button id="reset-btn">Reset</button>
+    </header>
+
+    <main class="canvas">
+      <h2>Choose Your Favorite Theme</h2>
+
+      <div class="color-container">
+        <div class="color-card">
+          <span class="button" id="grey"></span>
+          <p>Grey</p>
+        </div>
+
+        <div class="color-card">
+          <span class="button" id="white"></span>
+          <p>White</p>
+        </div>
+
+        <div class="color-card">
+          <span class="button" id="blue"></span>
+          <p>Blue</p>
+        </div>
+
+        <div class="color-card">
+          <span class="button" id="yellow"></span>
+          <p>Yellow</p>
+        </div>
+      </div>
+
+      <div class="theme-box"></div>
+      <h3 id="selected-theme">Current Theme : Default</h3>
+    </main>
+
+    <footer>
+      <p>Made with ❤️ by Sunder Kumar</p>
+    </footer>
+
+   <script src="script.js"></script>
+</body>
+</html>

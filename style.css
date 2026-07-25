@@ -1,0 +1,95 @@
+.hero{
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1{
+    font-size: 40px;
+}
+
+.hero p{
+    margin: 10px 0;
+}
+
+#random-btn{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.color-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.color-card{
+    text-align: center;
+}
+
+.color-card p{
+    margin-top: 8px;
+}
+#selected-theme{
+    text-align: center;
+    margin-top: 20px;
+    color: #333;
+}
+
+#grey {
+  background: grey;
+}
+
+#white {
+  background: white;
+}
+#blue {
+  background: blue;
+}
+#yellow {
+  background: yellow;
+}
+
+.button{
+    transition: 0.3s;
+}
+
+.button:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.button:active{
+    transform: scale(0.9);
+}
+.button{
+    width: 100px;
+    padding: 10px;
+    display:inline-block;
+    margin: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    height: 80px;
+    border: 2px solid #333;
+}
+.theme-box{
+    width: 250px;
+    margin: 20px auto;
+    padding: 15px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    text-align: center;
+}
+footer{
+    text-align: center;
+    margin-top: 40px;
+    padding: 15px;
+    font-size: 18px;
+}
+nav a{
+    text-decoration: none;
+    color: #333;
+    margin-right:15px;
+    font-size: 20px;
+    font-weight:bold;
+}
